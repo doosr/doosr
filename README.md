@@ -16,7 +16,7 @@
 
 I build connected products from end to end: the firmware on the device, the server, the web interface and the AI that reads the data. I work at **Inovaria Tech** in Sousse, Tunisia, and hold a professional Master's degree in IoT services development.
 
-[Lire en français](https://doosr.github.io/MyPortfolio/?lang=fr)
+[Lire en français](README.fr.md)
 
 ## What I do
 
